@@ -1,0 +1,127 @@
+/* src/components/shorts/ShortCard/ShortCard.module.css */
+.shortCard {
+  background: var(--color-card);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: all var(--transition-normal);
+  cursor: pointer;
+  border: 1px solid var(--color-border);
+}
+
+.shortCard:hover {
+  transform: scale(1.05);
+  box-shadow: var(--shadow-lg);
+  background: var(--color-hover);
+}
+
+/* Sizes */
+.default {
+  width: 180px;
+  flex-shrink: 0;
+}
+
+.large {
+  width: 220px;
+  flex-shrink: 0;
+}
+
+.small {
+  width: 150px;
+  flex-shrink: 0;
+}
+
+/* Thumbnail */
+.thumbnail {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+  background: var(--color-surface);
+}
+
+.thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-normal);
+}
+
+.shortCard:hover .thumbnail img {
+  transform: scale(1.1);
+}
+
+.duration {
+  position: absolute;
+  bottom: var(--spacing-sm);
+  right: var(--spacing-sm);
+  background: rgba(43, 45, 44, 0.9);
+  color: var(--color-primary);
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.platformBadge {
+  position: absolute;
+  top: var(--spacing-sm);
+  left: var(--spacing-sm);
+  background: var(--color-primary);
+  color: var(--color-background);
+  padding: 3px 6px;
+  border-radius: var(--radius-sm);
+  font-size: 0.65rem;
+  font-weight: 600;
+}
+
+/* Content */
+.content {
+  padding: var(--spacing-sm);
+}
+
+.title {
+  color: var(--color-text-primary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin: 0 0 var(--spacing-xs) 0;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: var(--spacing-xs);
+}
+
+.username {
+  color: var(--color-primary);
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.views {
+  color: var(--color-text-secondary);
+  font-size: 0.7rem;
+}
+
+.actions {
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--spacing-xs);
+}
+
+.watchLink {
+  color: var(--color-primary);
+  font-size: 0.75rem;
+  font-weight: 600;
+  transition: color var(--transition-fast);
+}
+
+.shortCard:hover .watchLink {
+  color: var(--color-text-primary);
+}

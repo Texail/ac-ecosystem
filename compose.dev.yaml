@@ -1,0 +1,19 @@
+name: MediaShkvarkBot
+services:
+  bot:
+    networks:
+      - front-tier
+  frontend:
+    networks:
+      - front-tier
+  backend:
+    networks:
+      - front-tier
+      - back-tier
+  database:
+    networks:
+      - back-tier
+
+networks:
+  front-tier:
+  back-tier:
